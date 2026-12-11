@@ -10,6 +10,12 @@
 
   <!-- Add your libraries' stylesheet links here -->
 
+  <!-- Library 1: Animate.css -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+
+  <!-- Library 2: AOS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
   <!-- Your own styles stay last -->
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -19,7 +25,8 @@
     <div class="container py-5">
       <p class="eyebrow mb-2">Fridays, June to September</p>
 
-      <h1 class="display-4 fw-bold mb-3">
+      <!-- Library 1: Animate.css -->
+      <h1 class="display-4 fw-bold mb-3 animate__animated animate__backInDown">
         <span id="hero-title">Lakeside Night Market</span>
       </h1>
 
@@ -36,7 +43,8 @@
         <h2 class="text-center mb-5">What you'll find</h2>
 
         <div class="row g-4">
-          <div class="col-md-4">
+          <!-- Library 2: AOS -->
+          <div class="col-md-4" data-aos="flip-right" data-aos-duration="2000" data-aos-delay="500">
             <article class="card h-100 text-center">
               <div class="card-body p-4">
                 <h3 class="h5">Street food</h3>
@@ -44,7 +52,8 @@
               </div>
             </article>
           </div>
-          <div class="col-md-4">
+          <!-- Library 2: AOS -->
+          <div class="col-md-4" data-aos="flip-right" data-aos-duration="2000" data-aos-delay="1000">
             <article class="card h-100 text-center">
               <div class="card-body p-4">
                 <h3 class="h5">Local makers</h3>
@@ -52,7 +61,8 @@
               </div>
             </article>
           </div>
-          <div class="col-md-4">
+          <!-- Library 2: AOS -->
+          <div class="col-md-4" data-aos="flip-right" data-aos-duration="2000" data-aos-delay="1500">
             <article class="card h-100 text-center">
               <div class="card-body p-4">
                 <h3 class="h5">Live music</h3>
@@ -94,7 +104,13 @@
 
   <!-- Add your libraries' scripts here -->
 
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
   <!-- Add any setup code your libraries need here, after their scripts -->
+
+  <script>
+    AOS.init();
+  </script>
 
 </body>
 </html>
